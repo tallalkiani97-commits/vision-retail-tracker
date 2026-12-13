@@ -1,0 +1,8 @@
+numpy>=1.24
+opencv-python>=4.8
+
+[dev]
+pytest>=8.0
+
+[model]
+ultralytics>=8.3

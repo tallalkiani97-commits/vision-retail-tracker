@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/vision_retail_tracker.egg-info/PKG-INFO
+src/vision_retail_tracker.egg-info/SOURCES.txt
+src/vision_retail_tracker.egg-info/dependency_links.txt
+src/vision_retail_tracker.egg-info/requires.txt
+src/vision_retail_tracker.egg-info/top_level.txt
+src/vision_tracking/__init__.py
+src/vision_tracking/centroid.py
+src/vision_tracking/events.py
+tests/test_tracker.py

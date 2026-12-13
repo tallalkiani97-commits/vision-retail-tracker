@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: vision-retail-tracker
+Version: 0.1.0
+Summary: Centroid tracking and event analytics for detected objects
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.24
+Requires-Dist: opencv-python>=4.8
+Provides-Extra: model
+Requires-Dist: ultralytics>=8.3; extra == "model"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
