@@ -14,7 +14,27 @@ Detection answers “what is in this frame?” Tracking answers “is this the s
 
 **Result:** The core tracker is testable without model weights. When the optional model dependency is installed, the video script writes an annotated MP4 with IDs.
 
-## Run it
+## Run it locally
+
+Run these commands in a terminal after cloning the repository. You need Python 3.10+, Git, and `pip`.
+
+```bash
+git clone https://github.com/tallalkiani97-commits/vision-retail-tracker.git
+cd vision-retail-tracker
+```
+
+### Windows PowerShell
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -e ".[dev,model]"
+pytest -q
+python scripts/make_sample_video.py
+python scripts/track_video.py data/sample_tracking.mp4 --model yolo11n.pt
+```
+
+### macOS/Linux
 
 ```bash
 python3 -m venv .venv
