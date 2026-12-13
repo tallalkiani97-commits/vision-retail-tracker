@@ -6,3 +6,5 @@ outputs/
 !data/sample_tracking.mp4
 !data/README.md
 !data/manifest.json
+
+*.egg-info/
