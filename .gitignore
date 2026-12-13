@@ -3,3 +3,6 @@ __pycache__/
 outputs/
 *.pyc
 *.mp4
+!data/sample_tracking.mp4
+!data/README.md
+!data/manifest.json

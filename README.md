@@ -21,10 +21,15 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev,model]"
 pytest -q
-python scripts/track_video.py input.mp4 --model yolo11n.pt
+python scripts/make_sample_video.py
+python scripts/track_video.py data/sample_tracking.mp4 --model yolo11n.pt
 ```
 
 The first model run may download weights. Use only footage you have permission to process.
+
+## Included dataset
+
+A small synthetic fixture is committed under [`data/`](data/). See [`data/README.md`](data/README.md) and [`data/manifest.json`](data/manifest.json) for provenance and reproduction instructions. It is included for reproducible smoke tests, not for accuracy claims.
 
 ## Architecture
 

@@ -1,0 +1,7 @@
+{
+  "dataset_name": "vision-retail-tracker-synthetic-fixture",
+  "source": "Generated locally by repository scripts",
+  "license": "Repository code license applies to generated fixture; no third-party media included",
+  "purpose": "Smoke test and reproducible demonstration only",
+  "accuracy_claims_supported": false
+}
